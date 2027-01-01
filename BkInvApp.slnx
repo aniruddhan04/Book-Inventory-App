@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="BkInvApp.Client/bkinvapp.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="BkInvApp.Server/BkInvApp.Server.csproj" />
+  <Project Path="BkInvAppCore/BkInvAppCore.csproj" />
+  <Project Path="BkInvAppInfrastructure/BkInvAppInfrastructure.csproj" />
+</Solution>
